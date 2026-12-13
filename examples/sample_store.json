@@ -1,0 +1,195 @@
+{
+  "store_version": 1,
+  "settings": {},
+  "batches": [
+    {
+      "id": "batch_d254124c7be6",
+      "name": "Spring-A",
+      "start_date": "2026-11-15",
+      "created_at": "2026-11-15T06:30:00Z"
+    },
+    {
+      "id": "batch_bbc73b959d42",
+      "name": "Spring-B",
+      "start_date": "2026-12-03",
+      "created_at": "2026-12-03T06:30:00Z"
+    },
+    {
+      "id": "batch_f55add4000d7",
+      "name": "Summer-C",
+      "start_date": "2026-12-11",
+      "created_at": "2026-12-11T06:30:00Z"
+    }
+  ],
+  "trays": [
+    {
+      "id": "tray_18875d4ef210",
+      "batch_id": "batch_d254124c7be6",
+      "label": "T1-1",
+      "group_label": "T1",
+      "count_index": 1,
+      "created_at": "2026-11-15T07:00:00Z"
+    },
+    {
+      "id": "tray_fda310fcf3da",
+      "batch_id": "batch_d254124c7be6",
+      "label": "T1-2",
+      "group_label": "T1",
+      "count_index": 2,
+      "created_at": "2026-11-15T07:00:00Z"
+    },
+    {
+      "id": "tray_af48f4877a78",
+      "batch_id": "batch_d254124c7be6",
+      "label": "T1-3",
+      "group_label": "T1",
+      "count_index": 3,
+      "created_at": "2026-11-15T07:00:00Z"
+    },
+    {
+      "id": "tray_a57594484667",
+      "batch_id": "batch_d254124c7be6",
+      "label": "T2-1",
+      "group_label": "T2",
+      "count_index": 1,
+      "created_at": "2026-11-15T07:00:00Z"
+    },
+    {
+      "id": "tray_cf1da0594899",
+      "batch_id": "batch_d254124c7be6",
+      "label": "T2-2",
+      "group_label": "T2",
+      "count_index": 2,
+      "created_at": "2026-11-15T07:00:00Z"
+    },
+    {
+      "id": "tray_0e7a93db5b3f",
+      "batch_id": "batch_bbc73b959d42",
+      "label": "L1-1",
+      "group_label": "L1",
+      "count_index": 1,
+      "created_at": "2026-12-03T07:00:00Z"
+    },
+    {
+      "id": "tray_572b0fc1a069",
+      "batch_id": "batch_bbc73b959d42",
+      "label": "L1-2",
+      "group_label": "L1",
+      "count_index": 2,
+      "created_at": "2026-12-03T07:00:00Z"
+    },
+    {
+      "id": "tray_ae160ad05faf",
+      "batch_id": "batch_bbc73b959d42",
+      "label": "L1-3",
+      "group_label": "L1",
+      "count_index": 3,
+      "created_at": "2026-12-03T07:00:00Z"
+    },
+    {
+      "id": "tray_b2afda5c6e09",
+      "batch_id": "batch_bbc73b959d42",
+      "label": "L1-4",
+      "group_label": "L1",
+      "count_index": 4,
+      "created_at": "2026-12-03T07:00:00Z"
+    }
+  ],
+  "yields": [
+    {
+      "id": "yield_377987806e14",
+      "tray_id": "tray_18875d4ef210",
+      "weight_g": 118.5,
+      "recorded_at": "2026-12-12T15:21:34Z"
+    },
+    {
+      "id": "yield_a94e8e9d9c1c",
+      "tray_id": "tray_18875d4ef210",
+      "weight_g": 23.0,
+      "recorded_at": "2026-12-12T16:21:34Z"
+    },
+    {
+      "id": "yield_1c5070dbc1da",
+      "tray_id": "tray_fda310fcf3da",
+      "weight_g": 132.0,
+      "recorded_at": "2026-12-12T19:21:34Z"
+    },
+    {
+      "id": "yield_91a81abc3d41",
+      "tray_id": "tray_a57594484667",
+      "weight_g": 96.5,
+      "recorded_at": "2026-12-12T20:21:34Z"
+    },
+    {
+      "id": "yield_5cefdb05ba1a",
+      "tray_id": "tray_0e7a93db5b3f",
+      "weight_g": 210.0,
+      "recorded_at": "2026-12-13T09:21:34Z"
+    },
+    {
+      "id": "yield_5a1337732fb7",
+      "tray_id": "tray_572b0fc1a069",
+      "weight_g": 187.5,
+      "recorded_at": "2026-12-13T10:21:34Z"
+    },
+    {
+      "id": "yield_2d3c8c35e1b9",
+      "tray_id": "tray_ae160ad05faf",
+      "weight_g": 195.0,
+      "recorded_at": "2026-12-13T11:21:34Z"
+    },
+    {
+      "id": "yield_e161b8df41a8",
+      "tray_id": "tray_b2afda5c6e09",
+      "weight_g": 42.0,
+      "recorded_at": "2026-12-13T12:21:34Z"
+    }
+  ],
+  "climate": [
+    {
+      "id": "climate_195458bc3c3b",
+      "batch_id": "batch_d254124c7be6",
+      "temp_c": 24.5,
+      "humidity_pct": 72.0,
+      "note": "morning check, leaf changed at 07:00",
+      "out_of_range": false,
+      "recorded_at": "2026-12-13T19:21:34Z"
+    },
+    {
+      "id": "climate_960ebd3e03cd",
+      "batch_id": "batch_d254124c7be6",
+      "temp_c": 26.0,
+      "humidity_pct": 66.0,
+      "note": "mulberry leaf top-up, trays rotated",
+      "out_of_range": false,
+      "recorded_at": "2026-12-13T13:21:34Z"
+    },
+    {
+      "id": "climate_90cc9f3ddefd",
+      "batch_id": "batch_d254124c7be6",
+      "temp_c": 33.5,
+      "humidity_pct": 54.0,
+      "note": "afternoon heat spike, window opened",
+      "out_of_range": true,
+      "recorded_at": "2026-12-12T19:21:34Z"
+    },
+    {
+      "id": "climate_1f0124516988",
+      "batch_id": "batch_bbc73b959d42",
+      "temp_c": 23.0,
+      "humidity_pct": 78.0,
+      "note": "evening check, humidity steady",
+      "out_of_range": false,
+      "recorded_at": "2026-12-13T17:21:34Z"
+    },
+    {
+      "id": "climate_306abac3614e",
+      "batch_id": "batch_bbc73b959d42",
+      "temp_c": 21.5,
+      "humidity_pct": 63.0,
+      "note": "cool night, damper cloth removed",
+      "out_of_range": false,
+      "recorded_at": "2026-12-13T01:21:34Z"
+    }
+  ]
+}

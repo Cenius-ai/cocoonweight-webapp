@@ -1,0 +1,8 @@
+# local store written by the tool
+cocoonweight_data.json
+# byte-compiled artefacts and pytest cache
+__pycache__/
+*.pyc
+.pytest_cache/
+# no secrets are used, but never commit a local env file
+.env

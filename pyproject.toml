@@ -1,0 +1,6 @@
+# CocoonWeight is a single-file, standard-library-only CLI, so this file carries
+# tool configuration only - there is nothing to build or publish.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

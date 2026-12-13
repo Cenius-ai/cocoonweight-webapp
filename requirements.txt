@@ -1,0 +1,7 @@
+# CocoonWeight runtime dependencies: none.
+#
+# The tool itself is plain Python and uses the standard library only
+# (argparse, json, hashlib, hmac, secrets, datetime, pathlib, tempfile).
+#
+# pytest is needed only to run the test suite (`python3 -m pytest`).
+pytest>=8.3,<10
