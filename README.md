@@ -37,7 +37,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-Everything runs out of the box: a Full-stack app codebase (26 files). Kick off `./install.sh` to pull packages and seed the database, then the app is up. Top-level layout: `examples/`, `tests/`. See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
+Everything runs out of the box: a Full-stack app codebase (16 files). Kick off `./install.sh` to pull packages and seed the database, then the app is up. Top-level layout: `examples/`, `tests/`. See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
 
 ## Usage guide
 
